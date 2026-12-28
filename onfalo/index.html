@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ónfalo, oráculo de sueños</title>
+<meta name="claude:search" content="Oráculo onírico y diario de sueños en español. Se escribe un sueño y la página reconoce sus símbolos, los cruza con arquetipos junguianos y mitos de muchas culturas, y ofrece un taller para convertirlo en relato. Incluye biblioteca de mitos, historial de sueños y un mandala psicodélico distinto para cada sueño. También: intérprete de sueños, dream journal, diccionario de símbolos.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4a4a">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Caprasimo&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="marca-app" href="#oraculo"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M3 24q21-24 42 0q-21 24-42 0"/><circle cx="24" cy="24" r="8"/></svg>Ónfalo</a>
+  <nav aria-label="Secciones">
+    <a href="#oraculo">Oráculo</a><a href="#lectura">Lectura</a><a href="#historia">Historia</a><a href="#suenos">Sueños</a><a href="#biblioteca">Biblioteca</a>
+  </nav>
+</header>
+
+<main>
+<section id="v-oraculo" data-v="oraculo">
+  <div class="portada">
+    <form id="f">
+      <h1>¿Qué soñaste?</h1>
+      <p class="sub">Escríbelo como venga. El ojo irá reuniendo tus símbolos.</p>
+      <label for="texto" class="oculto">Tu sueño</label>
+      <textarea id="texto" rows="7" placeholder="Estaba en una casa que no conocía…"></textarea>
+      <fieldset><legend>¿Con qué ánimo lo viviste?</legend><div id="tonos" class="fila"></div></fieldset>
+      <div class="fila"><button class="fuerte" id="consultar">Consultar al oráculo</button><button type="button" class="suave" id="nuevo" hidden>Empezar otro</button></div>
+      <p id="aviso" role="status"></p>
+      <div class="ejemplos"><span>O prueba con un sueño de ejemplo:</span><div id="ejemplos" class="fila"></div></div>
+    </form>
+    <div id="ojo"></div>
+  </div>
+</section>
+<section id="v-lectura" data-v="lectura" hidden></section>
+<section id="v-historia" data-v="historia" hidden></section>
+<section id="v-suenos" data-v="suenos" hidden></section>
+<section id="v-biblioteca" data-v="biblioteca" hidden>
+  <div class="banda azafran"><div class="ancho">
+    <h1>Biblioteca</h1>
+    <div class="filtros">
+      <div class="fila" id="ramas" role="group" aria-label="Qué explorar"></div>
+      <div class="buscar"><label for="busca" class="oculto">Buscar</label><input id="busca" type="search" placeholder="Buscar: luna, Kali, umbral…"><label for="region" class="oculto">Región</label><select id="region"></select></div>
+    </div>
+  </div></div>
+  <div class="banda crema"><div class="ancho" id="estante"></div></div>
+</section>
+</main>
+
+<footer><p>Ónfalo lee los sueños como mitos, no como síntomas: es un juego simbólico y narrativo, no una interpretación clínica. Los mitos están resumidos; muchos pertenecen a tradiciones vivas y tienen otras versiones. Si un sueño te angustia y se repite, habla con alguien de confianza o con un profesional.</p></footer>
+<dialog id="ficha" aria-labelledby="ficha-t"></dialog>
+<div id="nota" role="status" hidden></div>
+
+<script src="saber.js"></script>
+<script src="motor.js"></script>
+<script src="almacen.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

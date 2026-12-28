@@ -10,6 +10,7 @@ data/
   data_dictionary_language.csv    # descripción de cada columna
 eda_language_learning.py          # script del EDA
 index.html                        # portafolio web (Tailwind CSS vía CDN)
+onfalo/                           # Ónfalo, app aparte: oráculo de sueños
 outputs/
   figures/                        # 13 gráficos PNG
   tables/                         # tablas de resultados en CSV
